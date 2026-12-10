@@ -6,4 +6,4 @@ def run_tool_safety(call):
     try:
         return str(TOOLS[call["name"]].invoke(call["args"]))
     except Exception as err:
-        return f"Error running {call['name']}: {err}".        
+        return f"Error running {call['name']}: {err}"
